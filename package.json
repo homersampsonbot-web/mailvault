@@ -1,0 +1,17 @@
+{
+  "name": "mailvault",
+  "version": "1.0.0",
+  "private": true,
+  "scripts": {
+    "dev": "next dev",
+    "build": "next build",
+    "start": "next start"
+  },
+  "dependencies": {
+    "imap": "^0.8.19",
+    "mailparser": "^3.6.5",
+    "next": "^16.2.4",
+    "react": "^18",
+    "react-dom": "^18"
+  }
+}
